@@ -336,17 +336,93 @@
   min-height: 100vh;
 }
 
+
+/* Desktop layout */
+.admin-layout {
+  min-height: 100vh;
+}
+
 .manage-users-page {
   min-height: 100vh;
+  width: calc(100% - 250px);
   margin-left: 250px;
   padding: 32px;
+  box-sizing: border-box;
   background: #f5f7f2;
   color: #26352a;
 }
 
+/* Tablet and mobile */
+@media (max-width: 991px) {
+  .manage-users-page {
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0 !important;
+    padding: 75px 20px 24px;
+    box-sizing: border-box;
+  }
+}
+
+/* Small mobile */
 @media (max-width: 600px) {
   .manage-users-page {
-    margin-left: 205px;
+    width: 100%;
+    margin-left: 0 !important;
+    padding: 75px 14px 20px;
+  }
+
+  .users-header {
+    gap: 16px;
+  }
+
+  .users-header h1 {
+    font-size: 29px;
+  }
+
+  .users-header p:last-child {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .users-refresh-btn {
+    width: 100%;
+  }
+
+  .users-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .users-summary-card {
+    min-width: 0;
     padding: 16px;
+  }
+
+  .users-summary-card span {
+    font-size: 13px;
+  }
+
+  .users-summary-card strong {
+    font-size: 25px;
+  }
+
+  .users-toolbar {
+    padding: 14px;
+  }
+
+  .users-toolbar input,
+  .users-toolbar select {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .users-table-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .users-table {
+    min-width: 750px;
   }
 }
