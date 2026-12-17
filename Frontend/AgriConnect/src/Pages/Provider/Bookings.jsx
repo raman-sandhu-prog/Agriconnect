@@ -3,7 +3,7 @@ import ProviderSidebar from "../../Components/Provider/ProviderSidebar";
 import ProviderNavbar from "../../Components/Provider/ProviderNavbar";
 import "./Bookings.css";
 
-const API_URL = "http://localhost:5000/api/bookings";
+const API_URL = "/api/bookings";
 
 const FILTERS = [
   "all",

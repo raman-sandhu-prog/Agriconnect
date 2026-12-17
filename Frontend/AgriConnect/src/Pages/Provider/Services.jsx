@@ -15,7 +15,7 @@ import ProviderSidebar from "../../Components/Provider/ProviderSidebar";
 import ProviderNavbar from "../../Components/Provider/ProviderNavbar";
 import "./Services.css";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "/api";
 
 const emptyForm = {
   title: "",

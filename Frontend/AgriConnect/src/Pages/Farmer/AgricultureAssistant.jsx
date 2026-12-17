@@ -3,7 +3,7 @@ import FarmerSidebar from "../../Components/Farmer/FarmerSidebar";
 import FarmerNavbar from "../../Components/Farmer/FarmerNavbar";
 import "./AgricultureAssistant.css";
 
-const API_URL = "http://localhost:5000/api/ai-assistant/chat";
+const API_URL = "/api/ai-assistant/chat";
 
 const initialSuggestions = [
   "How should I care for wheat?",

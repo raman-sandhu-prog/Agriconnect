@@ -16,7 +16,7 @@ import ProviderSidebar from "../../Components/Provider/ProviderSidebar";
 import ProviderNavbar from "../../Components/Provider/ProviderNavbar";
 import "./ProviderDashboard.css";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "/api";
 
 function Dashboard() {
   const [sidebarOpen, setSidebarOpen] = useState(false);

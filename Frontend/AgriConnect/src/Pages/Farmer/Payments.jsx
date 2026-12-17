@@ -3,7 +3,7 @@ import FarmerSidebar from "../../Components/Farmer/FarmerSidebar";
 import FarmerNavbar from "../../Components/Farmer/FarmerNavbar";
 import "./farmerPayments.css";
 
-const API = "http://localhost:5000/api";
+const API = "/api";
 
 function FarmerPayments() {
   const [bookings, setBookings] = useState([]);

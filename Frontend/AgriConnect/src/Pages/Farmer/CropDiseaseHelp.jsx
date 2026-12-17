@@ -10,7 +10,7 @@ import {
 } from "react-icons/fa";
 import "./CropDiseaseHelp.css";
 
-const API_URL = "http://localhost:5000/api/crop-disease";
+const API_URL = "/api/crop-disease";
 
 const cropOptions = [
   "Wheat",

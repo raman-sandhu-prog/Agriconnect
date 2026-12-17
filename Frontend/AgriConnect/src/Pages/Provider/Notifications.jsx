@@ -4,7 +4,7 @@ import ProviderSidebar from "../../Components/Provider/ProviderSidebar";
 import ProviderNavbar from "../../Components/Provider/ProviderNavbar";
 import "./ProviderNotifications.css";
 
-const API_URL = "http://localhost:5000/api/bookings/provider";
+const API_URL = "/api/bookings/provider";
 
 function ProviderNotifications() {
   const [notifications, setNotifications] = useState([]);

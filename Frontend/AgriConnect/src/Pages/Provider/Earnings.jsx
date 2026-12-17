@@ -5,10 +5,10 @@ import ProviderNavbar from "../../Components/Provider/ProviderNavbar";
 import "./Earnings.css";
 
 const PAYMENTS_API_URL =
-  "http://localhost:5000/api/payments/provider/earnings";
+  "/api/payments/provider/earnings";
 
 const BOOKINGS_API_URL =
-  "http://localhost:5000/api/bookings/provider";
+  "/api/bookings/provider";
 
 const formatCurrency = (amount) =>
   `₹${Number(amount || 0).toLocaleString("en-IN", {

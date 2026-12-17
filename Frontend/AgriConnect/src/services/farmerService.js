@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api/farmer";
+const API_URL = "/api/farmer";
 
 // Get the saved authentication token
 const getToken = () => {

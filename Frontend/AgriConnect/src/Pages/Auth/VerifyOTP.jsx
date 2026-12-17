@@ -6,7 +6,7 @@ import {
 } from "react-router-dom";
 import "./Auth.css";
 
-const API_URL = "http://localhost:5000/api/auth";
+const API_URL = "/api/auth";
 const RESEND_WAIT_SECONDS = 60;
 
 const VerifyOTP = () => {

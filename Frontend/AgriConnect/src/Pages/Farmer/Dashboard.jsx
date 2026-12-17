@@ -64,7 +64,7 @@ const FarmerDashboard = () => {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/farmer/provider-request",
+        "/api/farmer/provider-request",
         {
           method: "GET",
           headers: {
@@ -180,7 +180,7 @@ const FarmerDashboard = () => {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/farmer/provider-request",
+        "/api/farmer/provider-request",
         {
           method: "POST",
           headers: {

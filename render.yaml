@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: agriconnect
+    runtime: node
+    plan: free
+    buildCommand: npm ci --prefix Backend && npm ci --prefix Frontend/AgriConnect && npm run build --prefix Frontend/AgriConnect
+    startCommand: npm start --prefix Backend
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: EMAIL_USER
+        sync: false
+      - key: EMAIL_PASS
+        sync: false

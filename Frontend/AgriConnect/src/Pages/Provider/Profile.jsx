@@ -4,7 +4,7 @@ import ProviderSidebar from "../../Components/Provider/ProviderSidebar";
 import ProviderNavbar from "../../Components/Provider/ProviderNavbar";
 import "./ProviderProfile.css";
 
-const API_URL = "http://localhost:5000/api/users/me";
+const API_URL = "/api/users/me";
 
 function ProviderProfile() {
   const [profile, setProfile] = useState({
