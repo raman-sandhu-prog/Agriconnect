@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import ProviderSidebar from "../../Components/Provider/ProviderSidebar";
 import ProviderNavbar from "../../Components/Provider/ProviderNavbar";
-import "./providerProfile.css";
+import "./ProviderProfile.css";
 
 const API_URL = "http://localhost:5000/api/users/me";
 

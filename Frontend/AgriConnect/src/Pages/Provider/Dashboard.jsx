@@ -14,7 +14,7 @@ import {
 
 import ProviderSidebar from "../../Components/Provider/ProviderSidebar";
 import ProviderNavbar from "../../Components/Provider/ProviderNavbar";
-import "./providerDashboard.css";
+import "./ProviderDashboard.css";
 
 const API_URL = "http://localhost:5000/api";
 
