@@ -1,0 +1,187 @@
+
+.provider-notifications-layout {
+  min-height: 100vh;
+  background: #f5f8f4;
+  color: #203328;
+}
+
+.provider-notifications-main {
+  min-width: 0;
+  margin-left: 260px;
+}
+
+.provider-notifications-content {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 34px;
+}
+
+.provider-notifications-heading {
+  margin-bottom: 28px;
+}
+
+.provider-notifications-heading > span {
+  color: #39834f;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.provider-notifications-heading h1 {
+  margin: 9px 0;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.provider-notifications-heading p {
+  margin: 0;
+  color: #78877c;
+  font-size: 14px;
+}
+
+.provider-notifications-list {
+  display: grid;
+  gap: 15px;
+}
+
+.provider-notification-card {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #e4ece4;
+  border-radius: 15px;
+  box-shadow: 0 4px 16px #173b2008;
+}
+
+.provider-notification-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 49px;
+  height: 49px;
+  border-radius: 14px;
+  background: #e8f5e9;
+  font-size: 22px;
+}
+
+.provider-notification-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.provider-notification-details h2 {
+  margin: 0 0 7px;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.provider-notification-details p {
+  margin: 0 0 9px;
+  color: #6f7e73;
+  font-size: 13px;
+}
+
+.provider-notification-details time {
+  color: #98a198;
+  font-size: 11px;
+}
+
+.provider-notification-status {
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #f0f2f0;
+  color: #59655c;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+
+.provider-notification-status.status-pending {
+  background: #fff3d9;
+  color: #95640a;
+}
+
+.provider-notification-status.status-accepted {
+  background: #e5f3ff;
+  color: #23699a;
+}
+
+.provider-notification-status.status-completed {
+  background: #e5f6e8;
+  color: #287a3d;
+}
+
+.provider-notification-status.status-rejected,
+.provider-notification-status.status-cancelled {
+  background: #ffebeb;
+  color: #a83a3a;
+}
+
+.provider-notifications-empty {
+  padding: 65px 25px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #e4ece4;
+  border-radius: 16px;
+}
+
+.provider-notifications-empty-icon {
+  margin-bottom: 15px;
+  font-size: 38px;
+}
+
+.provider-notifications-empty h2 {
+  margin: 0 0 10px;
+  font-size: 20px;
+}
+
+.provider-notifications-empty p {
+  margin: 0;
+  color: #78877c;
+  font-size: 14px;
+}
+
+.provider-notifications-error {
+  padding: 13px 16px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  background: #fff0f0;
+  color: #a32d2d;
+}
+
+@media (max-width: 1000px) {
+  .provider-notifications-main {
+    margin-left: 230px;
+  }
+
+  .provider-notifications-content {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 700px) {
+  .provider-notifications-main {
+    margin-left: 0;
+  }
+
+  .provider-notifications-content {
+    padding: 20px 14px;
+  }
+
+  .provider-notifications-heading h1 {
+    font-size: 27px;
+  }
+
+  .provider-notification-card {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 17px;
+  }
+
+  .provider-notification-status {
+    margin-left: 66px;
+  }
+}

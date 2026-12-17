@@ -1,0 +1,329 @@
+/* ==========================================
+   AGRICONNECT - PROFESSIONAL ADMIN SIDEBAR
+========================================== */
+
+/* Sidebar container */
+.admin-sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  z-index: 1000;
+
+  display: flex;
+  flex-direction: column;
+
+  width: 260px;
+  height: 100vh;
+  padding: 26px 18px 20px;
+  box-sizing: border-box;
+
+  background: #143629;
+  color: #f8faf9;
+
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 5px 0 24px rgba(16, 42, 31, 0.08);
+
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #426b54 transparent;
+}
+
+.admin-sidebar * {
+  box-sizing: border-box;
+}
+
+/* Brand section */
+.admin-sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  padding: 0 6px 25px;
+  margin-bottom: 25px;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.admin-brand-icon {
+  display: flex;
+  flex: 0 0 46px;
+  align-items: center;
+  justify-content: center;
+
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+
+  background: #d9f99d;
+  color: #173d2c;
+  font-size: 24px;
+
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.12);
+}
+
+.admin-sidebar-brand h2 {
+  margin: 0;
+
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 750;
+  line-height: 1.3;
+  letter-spacing: -0.5px;
+}
+
+.admin-sidebar-brand p {
+  margin: 5px 0 0;
+
+  color: #b4cbbd;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Navigation section */
+.admin-sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  width: 100%;
+  padding-top: 2px;
+}
+
+.admin-nav-heading {
+  margin: 0 0 10px;
+  padding: 0 12px;
+
+  color: #94b4a0;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+/* Navigation links */
+.admin-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  width: 100%;
+  min-height: 46px;
+  padding: 12px 13px;
+
+  border: 1px solid transparent;
+  border-radius: 11px;
+
+  color: #d3e2d8;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: none;
+
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.admin-nav-link span {
+  display: inline-flex;
+  flex: 0 0 22px;
+  align-items: center;
+  justify-content: center;
+
+  width: 22px;
+  font-size: 19px;
+  line-height: 1;
+}
+
+/* Hover state */
+.admin-nav-link:hover {
+  background: rgba(255, 255, 255, 0.075);
+  border-color: rgba(255, 255, 255, 0.06);
+  color: #ffffff;
+
+  transform: translateX(2px);
+}
+
+/* Active page */
+.admin-nav-link.active {
+  background: #d9f99d;
+  border-color: #d9f99d;
+
+  color: #183b2a;
+  font-weight: 700;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.admin-nav-link.active:hover {
+  background: #e6ffb9;
+  color: #183b2a;
+}
+
+/* Keyboard focus */
+.admin-nav-link:focus-visible,
+.admin-sidebar-logout:focus-visible {
+  outline: 2px solid #d9f99d;
+  outline-offset: 3px;
+}
+
+/* Logout button */
+.admin-sidebar-logout {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  width: 100%;
+  min-height: 46px;
+  margin-top: auto;
+  padding: 12px 13px;
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 11px;
+
+  background: rgba(255, 255, 255, 0.035);
+  color: #f1d8d8;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.admin-sidebar-logout:hover {
+  background: rgba(239, 68, 68, 0.13);
+  border-color: rgba(248, 113, 113, 0.35);
+  color: #fecaca;
+}
+
+/* If logout is wrapped in a footer */
+.admin-sidebar-footer {
+  margin-top: auto;
+  padding-top: 24px;
+}
+
+.admin-sidebar-footer .admin-sidebar-logout {
+  margin-top: 0;
+}
+
+/* Sidebar scrollbar */
+.admin-sidebar::-webkit-scrollbar {
+  width: 5px;
+}
+
+.admin-sidebar::-webkit-scrollbar-thumb {
+  background: #426b54;
+  border-radius: 10px;
+}
+
+.admin-sidebar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Dashboard content alignment */
+.admin-main-content {
+  min-width: 0;
+  min-height: 100vh;
+  margin-left: 260px;
+  padding: 30px;
+
+  background: #f5f8f5;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .admin-sidebar {
+    width: 225px;
+    padding: 22px 13px 17px;
+  }
+
+  .admin-sidebar-brand {
+    gap: 10px;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+  }
+
+  .admin-sidebar-brand h2 {
+    font-size: 18px;
+  }
+
+  .admin-main-content {
+    margin-left: 225px;
+    padding: 20px 16px;
+  }
+
+  .admin-nav-link {
+    gap: 10px;
+    padding: 11px;
+    font-size: 13px;
+  }
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+  .admin-sidebar {
+    width: 205px;
+    padding: 18px 10px 14px;
+  }
+
+  .admin-brand-icon {
+    flex-basis: 40px;
+    width: 40px;
+    height: 40px;
+    font-size: 21px;
+  }
+
+  .admin-sidebar-brand h2 {
+    font-size: 16px;
+  }
+
+  .admin-sidebar-brand p {
+    font-size: 11px;
+  }
+
+  .admin-nav-link {
+    gap: 8px;
+    min-height: 43px;
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  .admin-main-content {
+    margin-left: 205px;
+    padding: 14px 10px;
+  }
+}
+.admin-sidebar {
+  background: #143629 !important;
+  opacity: 1 !important;
+  filter: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+
+  transform: none;
+  box-shadow: 3px 0 12px rgba(0, 0, 0, 0.08);
+}
+
+.admin-sidebar,
+.admin-sidebar * {
+  text-shadow: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+.admin-sidebar-brand h2,
+.admin-sidebar-brand p,
+.admin-nav-link,
+.admin-nav-heading,
+.admin-sidebar-logout {
+  filter: none !important;
+  opacity: 1 !important;
+}

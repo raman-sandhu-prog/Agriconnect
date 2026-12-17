@@ -1,0 +1,340 @@
+.farmer-profile-page {
+  min-width: 0;
+}
+
+.farmer-profile-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.farmer-profile-eyebrow {
+  color: #27834b;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.farmer-profile-heading h1 {
+  margin: 7px 0;
+  color: #183c2b;
+  font-size: clamp(26px, 3vw, 34px);
+  font-weight: 800;
+}
+
+.farmer-profile-heading p,
+.farmer-profile-form-heading p {
+  margin: 0;
+  color: #718078;
+  font-size: 14px;
+}
+
+.farmer-profile-refresh,
+.farmer-profile-edit,
+.farmer-profile-cancel,
+.farmer-profile-save {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 11px 16px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.farmer-profile-refresh {
+  border: 1px solid #d8e8dc;
+  background: #fff;
+  color: #247b43;
+}
+
+.farmer-profile-refresh:hover {
+  background: #edf8ef;
+}
+
+.farmer-profile-refresh:disabled,
+.farmer-profile-cancel:disabled,
+.farmer-profile-save:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.farmer-profile-alert {
+  margin-bottom: 20px;
+  padding: 13px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.farmer-profile-alert.error {
+  border: 1px solid #f1cece;
+  background: #fff1f1;
+  color: #a62f2f;
+}
+
+.farmer-profile-alert.success {
+  border: 1px solid #cce8d2;
+  background: #edf9f0;
+  color: #26733d;
+}
+
+.farmer-profile-loading {
+  padding: 50px 20px;
+  border: 1px solid #e6eee8;
+  border-radius: 15px;
+  background: #fff;
+  color: #718078;
+  text-align: center;
+}
+
+.farmer-profile-grid {
+  display: grid;
+  grid-template-columns: minmax(250px, 0.8fr) minmax(0, 1.7fr);
+  align-items: start;
+  gap: 24px;
+}
+
+.farmer-profile-card,
+.farmer-profile-form-card {
+  overflow: hidden;
+  border: 1px solid #e5ece7;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 5px 20px rgba(30, 65, 43, 0.04);
+}
+
+.farmer-profile-cover {
+  height: 105px;
+  background: linear-gradient(125deg, #1f6638, #56a76a);
+}
+
+.farmer-profile-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 86px;
+  height: 86px;
+  margin: -43px auto 0;
+  border: 5px solid #fff;
+  border-radius: 50%;
+  background: #eaf6ed;
+  color: #398450;
+  font-size: 75px;
+}
+
+.farmer-profile-identity {
+  padding: 15px 20px 22px;
+  text-align: center;
+}
+
+.farmer-profile-identity h2 {
+  margin: 0 0 7px;
+  color: #24432f;
+  font-size: 21px;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.farmer-profile-identity p {
+  margin: 0 0 13px;
+  color: #718078;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.farmer-profile-role {
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: #eaf6ed;
+  color: #287944;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.farmer-profile-divider {
+  height: 1px;
+  margin: 0 22px;
+  background: #edf1ee;
+}
+
+.farmer-profile-contact {
+  display: grid;
+  gap: 19px;
+  padding: 24px;
+}
+
+.farmer-profile-contact div {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #5e7065;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.farmer-profile-contact svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: #398450;
+}
+
+.farmer-profile-form-card {
+  padding: 25px;
+}
+
+.farmer-profile-form-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 23px;
+  border-bottom: 1px solid #edf1ee;
+}
+
+.farmer-profile-form-heading h2 {
+  margin: 0 0 7px;
+  color: #24432f;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.farmer-profile-edit {
+  flex-shrink: 0;
+  border: 1px solid #d5e9da;
+  background: #eff8f1;
+  color: #287944;
+}
+
+.farmer-profile-edit:hover {
+  background: #dff0e3;
+}
+
+.farmer-profile-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 18px;
+  padding-top: 25px;
+}
+
+.farmer-profile-field {
+  min-width: 0;
+}
+
+.farmer-profile-field label {
+  display: block;
+  margin-bottom: 9px;
+  color: #3c5143;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.farmer-profile-field input {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: 12px 13px;
+  border: 1px solid #dce7df;
+  border-radius: 9px;
+  outline: none;
+  background: #fff;
+  color: #294b36;
+  font-size: 14px;
+  transition: border-color 0.2s ease;
+}
+
+.farmer-profile-field input:focus {
+  border-color: #348a51;
+}
+
+.farmer-profile-field input:disabled {
+  background: #f7f9f7;
+  color: #65766a;
+  cursor: not-allowed;
+}
+
+.farmer-profile-field small {
+  display: block;
+  margin-top: 7px;
+  color: #87938a;
+  font-size: 11px;
+}
+
+.farmer-profile-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+  padding-top: 22px;
+  border-top: 1px solid #edf1ee;
+}
+
+.farmer-profile-cancel {
+  border: 1px solid #dce5de;
+  background: #fff;
+  color: #58685d;
+}
+
+.farmer-profile-cancel:hover {
+  background: #f5f7f5;
+}
+
+.farmer-profile-save {
+  border: 1px solid #287b43;
+  background: #287b43;
+  color: #fff;
+}
+
+.farmer-profile-save:hover {
+  background: #1f6235;
+}
+
+@media (max-width: 1050px) {
+  .farmer-profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .farmer-profile-card {
+    max-width: none;
+  }
+
+  .farmer-profile-contact {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .farmer-profile-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .farmer-profile-form-card {
+    padding: 19px;
+  }
+
+  .farmer-profile-form-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .farmer-profile-fields {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .farmer-profile-contact {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .farmer-profile-actions button {
+    flex: 1;
+  }
+}

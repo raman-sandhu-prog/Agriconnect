@@ -1,0 +1,556 @@
+
+.ms-page {
+  color: #20352a;
+}
+
+.ms-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.ms-eyebrow {
+  color: #34845b;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.ms-header h1 {
+  margin: 9px 0;
+  color: #173c2b;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.ms-header p {
+  margin: 0;
+  color: #78867c;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.ms-refresh-btn {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #236b45;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.ms-refresh-btn:hover {
+  background: #184e32;
+}
+
+.ms-refresh-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ms-welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 28px;
+  margin-bottom: 25px;
+  border-radius: 17px;
+  color: white;
+  background: linear-gradient(120deg, #174c31, #36845a);
+  box-shadow: 0 7px 22px rgba(31, 91, 57, 0.1);
+}
+
+.ms-welcome > div:first-child > span {
+  color: #c9f2d5;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.ms-welcome h2 {
+  margin: 12px 0;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.ms-welcome p {
+  max-width: 650px;
+  margin: 0;
+  color: #e0f0e5;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.ms-welcome-icon {
+  flex-shrink: 0;
+  font-size: 58px;
+}
+
+.ms-alert {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.ms-alert button {
+  border: none;
+  background: transparent;
+  font-size: 19px;
+  cursor: pointer;
+}
+
+.ms-success {
+  border: 1px solid #c5e8cf;
+  background: #e8f7ed;
+  color: #22683c;
+}
+
+.ms-error {
+  border: 1px solid #f0cccc;
+  background: #fff0f0;
+  color: #a52c2c;
+}
+
+.ms-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.ms-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 23px;
+  border: 1px solid #e6ede6;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 4px 14px rgba(30, 65, 40, 0.035);
+}
+
+.ms-stat-icon {
+  display: grid;
+  place-items: center;
+  width: 51px;
+  height: 51px;
+  flex-shrink: 0;
+  border-radius: 13px;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.ms-icon-blue {
+  background: #e7f0ff;
+  color: #3169b0;
+}
+
+.ms-icon-green {
+  background: #e3f7e9;
+  color: #23713b;
+}
+
+.ms-icon-orange {
+  background: #fff0df;
+  color: #a96817;
+}
+
+.ms-stat-card p {
+  margin: 0 0 7px;
+  color: #7b887e;
+  font-size: 13px;
+}
+
+.ms-stat-card h3 {
+  margin: 0;
+  color: #1c3e2b;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.ms-content {
+  padding: 24px;
+  border: 1px solid #e5ece5;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 4px 15px rgba(30, 65, 40, 0.035);
+}
+
+.ms-content-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.ms-content-heading h2 {
+  margin: 0;
+  color: #1c3e2b;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.ms-content-heading p {
+  margin: 7px 0 0;
+  color: #849087;
+  font-size: 13px;
+}
+
+.ms-result-count {
+  padding: 7px 11px;
+  border-radius: 20px;
+  background: #eaf5ec;
+  color: #276640;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.ms-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.ms-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+  max-width: 520px;
+  padding: 0 14px;
+  border: 1px solid #dfe8df;
+  border-radius: 10px;
+  background: #fbfdfb;
+}
+
+.ms-search > span {
+  color: #6d8875;
+  font-size: 25px;
+}
+
+.ms-search input {
+  width: 100%;
+  min-width: 0;
+  padding: 13px 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #233c2b;
+  font-size: 13px;
+}
+
+.ms-search:focus-within {
+  border-color: #6ba47b;
+  box-shadow: 0 0 0 3px rgba(60, 130, 80, 0.08);
+}
+
+.ms-filter {
+  min-width: 160px;
+  padding: 13px;
+  border: 1px solid #dfe8df;
+  border-radius: 10px;
+  background: white;
+  color: #344c3b;
+  font-size: 13px;
+  outline-color: #6ba47b;
+}
+
+.ms-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.ms-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.ms-table th {
+  padding: 15px 12px;
+  border-bottom: 1px solid #e6ece6;
+  background: #f7faf7;
+  color: #728075;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.ms-table td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #edf1ed;
+  color: #526156;
+  font-size: 12px;
+  vertical-align: middle;
+}
+
+.ms-table tbody tr:hover {
+  background: #fbfdfb;
+}
+
+.ms-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.ms-service-cell {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 220px;
+  max-width: 300px;
+}
+
+.ms-service-image,
+.ms-service-placeholder {
+  width: 47px;
+  height: 47px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.ms-service-placeholder {
+  display: grid;
+  place-items: center;
+  background: #eaf5ec;
+  font-size: 23px;
+}
+
+.ms-service-cell strong {
+  display: block;
+  margin-bottom: 5px;
+  color: #254732;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.ms-service-cell div:last-child > span,
+.ms-service-cell div:last-child > span:not(:empty) {
+  color: #879389;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.ms-category {
+  display: inline-block;
+  padding: 6px 9px;
+  border-radius: 7px;
+  background: #eef4ff;
+  color: #4165a1;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.ms-price {
+  color: #24613a;
+  white-space: nowrap;
+}
+
+.ms-price-unit {
+  display: block;
+  margin-top: 4px;
+  color: #89958b;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.ms-status {
+  display: inline-block;
+  padding: 6px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.ms-status-available {
+  background: #e3f5e8;
+  color: #23713b;
+}
+
+.ms-status-unavailable {
+  background: #fff0ee;
+  color: #b23a32;
+}
+
+.ms-toggle-btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.ms-disable-btn {
+  background: #fff0ee;
+  color: #b23a32;
+}
+
+.ms-disable-btn:hover {
+  background: #ffdedb;
+}
+
+.ms-enable-btn {
+  background: #e3f5e8;
+  color: #23713b;
+}
+
+.ms-enable-btn:hover {
+  background: #ccebd5;
+}
+
+.ms-toggle-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.ms-state,
+.ms-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 55px 20px;
+  text-align: center;
+}
+
+.ms-state p,
+.ms-empty p {
+  color: #839086;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.ms-spinner {
+  width: 34px;
+  height: 34px;
+  border: 3px solid #dce9df;
+  border-top-color: #277447;
+  border-radius: 50%;
+  animation: ms-spin 0.8s linear infinite;
+}
+
+@keyframes ms-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ms-empty-icon {
+  display: grid;
+  place-items: center;
+  width: 62px;
+  height: 62px;
+  margin-bottom: 15px;
+  border-radius: 50%;
+  background: #e9f6eb;
+  font-size: 28px;
+}
+
+.ms-empty h3 {
+  margin: 0;
+  color: #244732;
+  font-size: 18px;
+}
+
+.ms-empty p {
+  max-width: 400px;
+  margin-bottom: 0;
+}
+
+.ms-footer {
+  padding: 22px 0 5px;
+  color: #8a958b;
+  font-size: 12px;
+}
+
+@media (max-width: 1200px) {
+  .ms-stats {
+    gap: 12px;
+  }
+
+  .ms-stat-card {
+    padding: 17px;
+  }
+}
+
+@media (max-width: 768px) {
+  .ms-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .ms-header h1 {
+    font-size: 25px;
+  }
+
+  .ms-welcome {
+    padding: 21px;
+  }
+
+  .ms-welcome h2 {
+    font-size: 20px;
+  }
+
+  .ms-welcome-icon {
+    font-size: 40px;
+  }
+
+  .ms-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .ms-content {
+    padding: 17px 12px;
+  }
+
+  .ms-content-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .ms-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .ms-search {
+    max-width: none;
+  }
+
+  .ms-filter {
+    width: 100%;
+  }
+
+  .ms-table {
+    min-width: 950px;
+  }
+}
+
+@media (max-width: 420px) {
+  .ms-welcome-icon {
+    display: none;
+  }
+
+  .ms-stat-card {
+    padding: 16px;
+  }
+}

@@ -1,0 +1,620 @@
+.agri-assistant-page {
+  width: 100%;
+  min-width: 0;
+  min-height: calc(100vh - 80px);
+  padding: 24px;
+  background: #f3f7f1;
+  color: #263b2b;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.agri-assistant-page *,
+.agri-assistant-page *::before,
+.agri-assistant-page *::after {
+  box-sizing: border-box;
+}
+
+.agri-assistant-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1350px;
+  height: calc(100vh - 128px);
+  min-height: 480px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e0e9dc;
+  border-radius: 22px;
+  box-shadow: 0 10px 35px rgba(39, 76, 42, 0.08);
+}
+
+/* Header */
+
+.agri-assistant-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px 26px;
+  background: #ffffff;
+  border-bottom: 1px solid #e8eee5;
+}
+
+.agri-assistant-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+}
+
+.agri-assistant-heading > div:last-child {
+  min-width: 0;
+}
+
+.agri-assistant-avatar {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  background: #e8f4e5;
+  border: 1px solid #d5e9d0;
+  border-radius: 18px;
+  font-size: 30px;
+}
+
+.agri-assistant-heading h1 {
+  margin: 0 0 5px;
+  color: #234b2b;
+  font-size: 24px;
+  font-weight: 750;
+  line-height: 1.3;
+}
+
+.agri-assistant-heading p {
+  margin: 0 0 8px;
+  color: #748174;
+  font-size: 14px;
+}
+
+.agri-assistant-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #43844a;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.agri-status-dot {
+  width: 8px;
+  height: 8px;
+  background: #42a653;
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px #e9f7e9;
+}
+
+.agri-clear-chat {
+  flex-shrink: 0;
+  padding: 11px 16px;
+  color: #386740;
+  background: #f0f7ee;
+  border: 1px solid #dcebd8;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.agri-clear-chat:hover:not(:disabled) {
+  background: #e2f0de;
+  transform: translateY(-1px);
+}
+
+.agri-clear-chat:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Information notice */
+
+.agri-assistant-notice {
+  display: flex;
+  flex-shrink: 0;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 18px 22px 0;
+  padding: 13px 16px;
+  background: #f5f9ed;
+  border: 1px solid #e7edcf;
+  border-radius: 12px;
+}
+
+.agri-assistant-notice > span {
+  flex-shrink: 0;
+  font-size: 19px;
+}
+
+.agri-assistant-notice p {
+  margin: 0;
+  color: #62734d;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Chat area */
+
+.agri-chat-messages {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 22px;
+  min-width: 0;
+  min-height: 0;
+  padding: 24px 26px 20px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background:
+    radial-gradient(
+      circle at 90% 10%,
+      rgba(226, 241, 218, 0.28),
+      transparent 28%
+    ),
+    #fbfcfa;
+  scroll-behavior: smooth;
+}
+
+.agri-chat-messages::-webkit-scrollbar {
+  width: 7px;
+}
+
+.agri-chat-messages::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.agri-chat-messages::-webkit-scrollbar-thumb {
+  background: #d5e2d0;
+  border-radius: 20px;
+}
+
+.agri-chat-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+}
+
+.agri-chat-row-user {
+  justify-content: flex-end;
+}
+
+.agri-chat-row-assistant {
+  justify-content: flex-start;
+}
+
+.agri-chat-avatar {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  background: #e9f4e5;
+  border: 1px solid #d9e9d4;
+  border-radius: 13px;
+  font-size: 20px;
+}
+
+.agri-chat-message-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  max-width: min(78%, 720px);
+  min-width: 0;
+}
+
+.agri-chat-row-user .agri-chat-message-content {
+  align-items: flex-end;
+}
+
+.agri-chat-bubble {
+  max-width: 100%;
+  padding: 16px 19px;
+  color: #39473b;
+  background: #ffffff;
+  border: 1px solid #e4ebe0;
+  border-radius: 5px 18px 18px 18px;
+  box-shadow: 0 3px 10px rgba(38, 65, 39, 0.035);
+  font-size: 14px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.agri-chat-row-user .agri-chat-bubble {
+  color: #ffffff;
+  background: #347b40;
+  border-color: #347b40;
+  border-radius: 18px 5px 18px 18px;
+  box-shadow: 0 4px 12px rgba(52, 123, 64, 0.12);
+}
+
+/* Suggested questions */
+
+.agri-chat-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 9px;
+  width: 100%;
+}
+
+.agri-chat-suggestions p {
+  flex-basis: 100%;
+  margin: 0 0 1px;
+  color: #778477;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.agri-chat-suggestions button {
+  max-width: 100%;
+  padding: 9px 12px;
+  color: #347441;
+  background: #f4f9f1;
+  border: 1px solid #dcebd6;
+  border-radius: 20px;
+  font-size: 12px;
+  line-height: 1.4;
+  text-align: left;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.agri-chat-suggestions button:hover:not(:disabled) {
+  background: #e6f3e1;
+  border-color: #b9d9b0;
+}
+
+.agri-chat-suggestions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Typing indicator */
+
+.agri-chat-bubble.agri-typing {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  color: #718170;
+  font-size: 13px;
+}
+
+.agri-typing span {
+  animation: agri-typing-pulse 1.2s infinite;
+}
+
+.agri-typing span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.agri-typing span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes agri-typing-pulse {
+  0%, 60%, 100% {
+    opacity: 0.25;
+    transform: translateY(0);
+  }
+
+  30% {
+    opacity: 1;
+    transform: translateY(-3px);
+  }
+}
+
+/* Input area */
+
+.agri-chat-form {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 22px 10px;
+  background: #ffffff;
+  border-top: 1px solid #e8eee5;
+}
+
+.agri-chat-form input {
+  flex: 1;
+  width: 0;
+  min-width: 0;
+  padding: 15px 18px;
+  color: #293d2d;
+  background: #f8faf7;
+  border: 1px solid #dce6d8;
+  border-radius: 13px;
+  outline: none;
+  font-family: inherit;
+  font-size: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.agri-chat-form input::placeholder {
+  color: #98a396;
+}
+
+.agri-chat-form input:focus {
+  background: #ffffff;
+  border-color: #72ad72;
+  box-shadow: 0 0 0 3px rgba(76, 145, 76, 0.1);
+}
+
+.agri-chat-form input:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.agri-chat-form button {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 49px;
+  padding: 0 23px;
+  color: #ffffff;
+  background: #347b40;
+  border: 1px solid #347b40;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.agri-chat-form button:hover:not(:disabled) {
+  background: #286a34;
+  transform: translateY(-1px);
+}
+
+.agri-chat-form button:disabled {
+  background: #9ab69b;
+  border-color: #9ab69b;
+  cursor: not-allowed;
+}
+
+.agri-chat-form button span {
+  font-size: 16px;
+}
+
+/* Footer */
+
+.agri-assistant-footer {
+  flex-shrink: 0;
+  margin: 0;
+  padding: 0 16px 12px;
+  color: #99a396;
+  background: #ffffff;
+  font-size: 11px;
+  text-align: center;
+}
+
+/* Keyboard accessibility */
+
+.agri-assistant-page button:focus-visible {
+  outline: 3px solid rgba(58, 130, 66, 0.35);
+  outline-offset: 3px;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .agri-assistant-page {
+    padding: 18px;
+  }
+
+  .agri-assistant-container {
+    height: calc(100vh - 116px);
+  }
+
+  .agri-assistant-header {
+    padding: 19px 20px;
+  }
+
+  .agri-assistant-notice {
+    margin: 14px 16px 0;
+  }
+
+  .agri-chat-messages {
+    padding: 21px 18px;
+  }
+
+  .agri-chat-message-content {
+    max-width: 85%;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .agri-assistant-page {
+    min-height: 0;
+    padding: 12px;
+  }
+
+  .agri-assistant-container {
+    width: 100%;
+    height: calc(100dvh - 100px);
+    min-height: 400px;
+    border: 1px solid #e0e9dc;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(39, 76, 42, 0.06);
+  }
+
+  .agri-assistant-header {
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px 12px;
+  }
+
+  .agri-assistant-heading {
+    gap: 10px;
+  }
+
+  .agri-assistant-heading .agri-assistant-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    font-size: 22px;
+  }
+
+  .agri-assistant-heading h1 {
+    font-size: 16px;
+  }
+
+  .agri-assistant-heading p {
+    max-width: 205px;
+    font-size: 11px;
+    line-height: 1.4;
+  }
+
+  .agri-assistant-status {
+    font-size: 10px;
+  }
+
+  .agri-status-dot {
+    width: 7px;
+    height: 7px;
+  }
+
+  .agri-clear-chat {
+    padding: 9px 10px;
+    font-size: 11px;
+  }
+
+  .agri-assistant-notice {
+    gap: 9px;
+    margin: 10px 10px 0;
+    padding: 10px;
+  }
+
+  .agri-assistant-notice p {
+    font-size: 11px;
+    line-height: 1.5;
+  }
+
+  .agri-chat-messages {
+    gap: 17px;
+    padding: 16px 10px;
+  }
+
+  .agri-chat-row {
+    gap: 8px;
+  }
+
+  .agri-chat-avatar {
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+    font-size: 16px;
+  }
+
+  .agri-chat-message-content {
+    max-width: calc(100% - 38px);
+    gap: 9px;
+  }
+
+  .agri-chat-bubble {
+    padding: 11px 12px;
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  .agri-chat-suggestions {
+    gap: 7px;
+  }
+
+  .agri-chat-suggestions button {
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+
+  .agri-chat-form {
+    gap: 8px;
+    padding: 10px 9px 8px;
+  }
+
+  .agri-chat-form input {
+    padding: 12px 10px;
+    font-size: 12px;
+  }
+
+  .agri-chat-form button {
+    gap: 6px;
+    min-height: 43px;
+    padding: 0 12px;
+    font-size: 12px;
+  }
+
+  .agri-assistant-footer {
+    padding: 0 8px 9px;
+    font-size: 9px;
+  }
+}
+
+/* Short screens */
+
+@media (max-height: 650px) and (min-width: 601px) {
+  .agri-assistant-page {
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+
+  .agri-assistant-container {
+    height: calc(100vh - 104px);
+    min-height: 420px;
+  }
+
+  .agri-assistant-header {
+    padding-top: 13px;
+    padding-bottom: 13px;
+  }
+
+  .agri-assistant-notice {
+    margin-top: 10px;
+    padding: 9px 13px;
+  }
+
+  .agri-chat-messages {
+    gap: 14px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+  }
+
+  .agri-chat-form {
+    padding-top: 10px;
+  }
+}
+
+/* Reduced motion preference */
+
+@media (prefers-reduced-motion: reduce) {
+  .agri-assistant-page *,
+  .agri-assistant-page *::before,
+  .agri-assistant-page *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

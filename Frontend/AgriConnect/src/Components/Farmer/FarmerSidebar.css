@@ -1,0 +1,180 @@
+
+/* AgriConnect Farmer Sidebar */
+
+.agri-farmer-sidebar,
+.agri-farmer-sidebar *,
+.agri-farmer-sidebar *::before,
+.agri-farmer-sidebar *::after {
+  box-sizing: border-box;
+}
+
+.agri-farmer-sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  z-index: 1201;
+  display: flex;
+  flex-direction: column;
+  width: 255px;
+  height: 100vh;
+  padding: 25px 17px;
+  overflow-y: auto;
+  background: #fff;
+  border-right: 1px solid #e6eee4;
+  color: #26352a;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.agri-farmer-sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 3px 7px 27px;
+  border-bottom: 1px solid #edf1eb;
+}
+
+.agri-farmer-brand-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 54px;
+  height: 54px;
+  border-radius: 15px;
+  background: #e5f5e7;
+  color: #2e7d43;
+  font-size: 25px;
+}
+
+.agri-farmer-sidebar-brand h2 {
+  margin: 0;
+  color: #236b35;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.agri-farmer-sidebar-brand p {
+  margin: 5px 0 0;
+  color: #849084;
+  font-size: 13px;
+}
+
+.agri-farmer-sidebar-label {
+  margin: 27px 10px 15px;
+  color: #9aa49a;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.agri-farmer-sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.agri-farmer-sidebar .agri-farmer-sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-height: 48px;
+  padding: 12px 13px;
+  border-radius: 10px;
+  background: transparent;
+  color: #647365;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.agri-farmer-sidebar .agri-farmer-sidebar-link:hover {
+  background: #f1f8f0;
+  color: #26753a;
+}
+
+.agri-farmer-sidebar .agri-farmer-sidebar-active {
+  background: #e8f5e8;
+  color: #26753a;
+  font-weight: 750;
+}
+
+.agri-farmer-link-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  font-size: 17px;
+}
+
+.agri-farmer-sidebar-bottom {
+  margin-top: auto;
+  padding-top: 25px;
+}
+
+.agri-farmer-sidebar-note {
+  padding: 16px 12px;
+  border-radius: 12px;
+  background: #f3f9f1;
+  color: #347745;
+}
+
+.agri-farmer-sidebar-note > svg {
+  font-size: 19px;
+}
+
+.agri-farmer-sidebar-note p {
+  margin: 8px 0 0;
+  color: #607561;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.agri-farmer-sidebar .agri-farmer-logout {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  margin-top: 15px;
+  padding: 14px 13px;
+  border: 0;
+  border-radius: 9px;
+  background: #fff2f0;
+  color: #b43d35;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+.agri-farmer-sidebar .agri-farmer-logout:hover {
+  background: #ffe4e0;
+}
+
+.agri-farmer-sidebar-overlay {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .agri-farmer-sidebar {
+    width: 270px;
+    transform: translateX(-100%);
+    transition: transform 0.25s ease;
+    box-shadow: none;
+  }
+
+  .agri-farmer-sidebar.agri-farmer-sidebar-open {
+    transform: translateX(0);
+    box-shadow: 8px 0 30px rgb(0 0 0 / 12%);
+  }
+
+  .agri-farmer-sidebar-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1200;
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    background: rgb(20 35 22 / 40%);
+  }
+}
