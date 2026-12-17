@@ -17,7 +17,7 @@ import {
   updateFarmerProfile,
 } from "../../services/farmerService";
 
-import "./farmerProfile.css";
+import "./FarmerProfile.css";
 
 function FarmerProfile() {
   const [profile, setProfile] = useState({

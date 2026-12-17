@@ -14,7 +14,7 @@ import FarmerSidebar from "../../Components/Farmer/FarmerSidebar";
 import FarmerNavbar from "../../Components/Farmer/FarmerNavbar";
 import { getMyBookings } from "../../services/farmerService";
 
-import "./farmerBookings.css";
+import "./FarmerBookings.css";
 
 function FarmerBookings() {
   const [bookings, setBookings] = useState([]);

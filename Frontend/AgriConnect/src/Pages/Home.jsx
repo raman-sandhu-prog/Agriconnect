@@ -1,6 +1,6 @@
 import Navbar from "../Components/Common/Navbar";
 import Hero from "../Components/Home/Hero";
-import PopularServices from "../Components/Home/popularServices";
+import PopularServices from "../Components/Home/PopularServices";
 import ContactSection from "../Components/Home/ContactSection";
 import AboutSection from "../Components/Home/AboutSection";
 
