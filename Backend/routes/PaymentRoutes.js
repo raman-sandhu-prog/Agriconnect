@@ -12,7 +12,7 @@ const {
   getMyPayments,
   getProviderPayments,
   getProviderEarnings,
-} = require("../Controllers.js/paymentController");
+} = require("../Controllers.js/PaymentController");
 
 router.post(
   "/create",
